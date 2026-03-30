@@ -4,6 +4,8 @@
   
    ```bash
    bun install
+   # or
+   npm install
    ```
 
 2. **Environment Variables:**  
@@ -23,5 +25,7 @@
 
    ```bash
    bun run dev
+   # or
+   npm run dev
    ```
 
