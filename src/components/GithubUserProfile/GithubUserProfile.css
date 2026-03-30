@@ -1,0 +1,63 @@
+.profile {
+    max-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 1rem;
+    align-items: flex-start;
+}
+
+.profile__avatar {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    border: 1px solid gray;
+}
+
+.profile__name {
+    font-size: 22px;
+    color: white;
+    font-weight: bold;
+    margin: 0;
+}
+
+.profile__login {
+    font-size: 22px;
+    color: gray;
+    margin: 4px 0 0;
+}
+
+.profile__bio {
+    font-size: 14px;
+    color: white;
+    margin: 0;
+}
+
+.profile__meta {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    color: white;
+}
+
+.profile__stats {
+    display: flex;
+    gap: 16px;
+    font-size: 14px;
+    color: gray;
+}
+
+.profile__stats strong {
+   font-weight: bold;
+   color: white;
+}
+
+.icon {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    position: relative;
+    top: -2px;
+    margin-right: 4px;
+    color: gray;
+}
