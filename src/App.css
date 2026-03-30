@@ -1,0 +1,15 @@
+.app-layout {
+    display: flex;          
+    flex-direction: row;    
+    gap: 20px;              
+    align-items: flex-start; 
+    padding: 20px;          
+}
+
+.app-layout > :first-child {
+    flex: 1; 
+}
+
+.app-layout > :last-child {
+    flex: 2; 
+}
