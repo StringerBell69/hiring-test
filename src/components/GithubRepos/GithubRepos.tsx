@@ -1,5 +1,5 @@
-import { useGithubRepos } from "../../../hooks/useGithub";
-import { CircularProgress} from "@mui/material";
+import { useGithubRepos } from "../../hooks/useGithub";
+import { CircularProgress } from "@mui/material";
 import { Star, GitFork } from "lucide-react";
 import "./GithubRepos.css";
 import Card from '@mui/material/Card';
@@ -7,28 +7,28 @@ import CardContent from '@mui/material/CardContent';
 import Typography from '@mui/material/Typography';
 
 export default function GithubRepos() {
-    const { data, isLoading, error } = useGithubRepos();
+  const { data, isLoading, error } = useGithubRepos();
 
-    if (isLoading) {
-        return <CircularProgress />;
-    }
+  if (isLoading) {
+    return <CircularProgress />;
+  }
 
-    if (error) {
-        return <div>Error: {error.message}</div>;
-    }
+  if (error) {
+    return <div>Error: {error.message}</div>;
+  }
 
-    if (!data) {
-        return <div>No repos found</div>;
-    }
+  if (!data) {
+    return <div>No repos found</div>;
+  }
 
-   return (
-  <div className="repos__grid">
-    {data.map(repo => (
-      <Card key={repo.id} className="repo__card__horizontal">
+  return (
+    <div className="repos__grid">
+      {data.map(repo => (
+        <Card key={repo.id} className="repo__card__horizontal">
           <CardContent className="card__content__left">
-            <Typography 
-              variant="h6" 
-              className="repo__title" 
+            <Typography
+              variant="h6"
+              className="repo__title"
               onClick={() => window.open(repo.html_url, '_blank')}
             >
               {repo.name}
@@ -42,11 +42,11 @@ export default function GithubRepos() {
               </Typography>
             </div>
           </CardContent>
-      </Card>
-    ))}
-  </div>
-);
-      
-  
+        </Card>
+      ))}
+    </div>
+  );
+
+
 
 }

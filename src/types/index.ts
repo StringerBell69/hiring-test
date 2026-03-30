@@ -24,3 +24,10 @@ export interface GitHubRepo {
   fork: boolean;
   visibility: string;
 }
+
+export interface Todo {
+    id: number;
+    content: string;
+    done: boolean;
+}
+  

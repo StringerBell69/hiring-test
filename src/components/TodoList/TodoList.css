@@ -1,0 +1,106 @@
+.todo__container {
+    width: 75%;
+    margin: 32px auto;
+    padding: 24px;
+    background-color: #16171d;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+.todo__header {
+    text-align: center;
+    margin-bottom: 24px !important;
+    font-weight: bold !important;
+    color: white;
+}
+
+.todo__stats {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    background-color: #1f2028;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+
+.todo__stats__text {
+    color: #9ca3af !important;
+}
+
+.todo__input__container {
+    margin-bottom: 16px;
+    background-color: #1f2028;
+    border-radius: 4px;
+}
+
+.todo__input__container .MuiInputBase-input {
+    color: gray;
+}
+
+.todo__input__container .MuiInputLabel-root {
+    color: gray;
+}
+
+.todo__add__container {
+    display: flex;
+    gap: 12px;
+}
+
+.todo__add__button {
+    background-color: gray !important;
+    color: white !important;
+}
+
+.todo__list {
+    margin-top: 24px !important;
+}
+
+.todo__item {
+    background-color: #1f2028;
+    margin-bottom: 8px !important;
+    border-radius: 6px !important;
+    border: 1px solid gray;
+    padding-right: 90px !important;
+}
+
+.todo__empty__message {
+    text-align: center;
+    padding: 32px 0 !important;
+    color: lightgray !important;
+    background-color: #1f2028;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+
+.todo__text {
+    color: white;
+    word-break: break-word;
+}
+
+.todo__text__completed {
+    color: white;
+    opacity: 0.5;
+    text-decoration: line-through;
+    word-break: break-word;
+}
+
+.todo__delete__button {
+    color: white !important;
+}
+
+.todo__checkbox {
+    color: lightgray !important;
+}
+
+.todo__input__container .MuiOutlinedInput-notchedOutline {
+    border-color: gray;
+}
+
+.todo__input__container .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: lightgray;
+}
+
+.todo__input__container .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: white !important;
+}
